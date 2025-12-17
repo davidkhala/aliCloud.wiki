@@ -4,7 +4,8 @@ Model API平台
 
 
 # 百炼
-[console](https://bailian.console.aliyun.com/?tab=model&productCode=p_efm&switchAgent=12862667#/model-market)
-
+[cn console](https://bailian.console.aliyun.com)
+[global console](https://modelstudio.console.alibabacloud.com)
+- aka. Alibaba Cloud Model Studio
 # 人工智能平台PAI
 - compete with Microsoft Foundry
